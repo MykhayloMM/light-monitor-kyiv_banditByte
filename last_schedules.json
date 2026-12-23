@@ -1,22 +1,16 @@
 {
   "github": {
     "GPV29.1": {
-      "2026-12-22": {
+      "2026-12-23": {
         "status": "normal",
         "slots": [
           true,
           true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
+          false,
+          false,
+          false,
+          false,
+          false,
           false,
           false,
           false,
@@ -46,73 +40,30 @@
           false,
           false,
           false,
+          false,
+          false,
           true,
           true,
           true,
           true,
           true,
-          true
+          true,
+          true,
+          false,
+          false,
+          false
         ]
       }
     }
   },
   "yasno": {
     "GPV29.1": {
-      "2026-12-22": {
-        "status": "normal",
-        "slots": [
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          false,
-          true,
-          true,
-          true,
-          true,
-          true,
-          true
-        ]
-      },
       "2026-12-23": {
-        "status": "pending",
+        "status": "emergency",
+        "slots": null
+      },
+      "2026-12-24": {
+        "status": "emergency",
         "slots": null
       }
     }
